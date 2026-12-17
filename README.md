@@ -1,6 +1,15 @@
 # NFC Business Card PCB
- 
- 
+
+## Images
+
+| Front | Back |
+|---|---|
+| ![PCB Front](./assets/PCB_Front.png) | ![PCB Back](./assets/PCB_Back.png) |
+
+| PCB Layout | Schematic |
+|---|---|
+| ![PCB Design](./assets/PCB_Design.png) | ![Schematic](./assets/Schematic.png) |
+
 ## Bill of Materials
  
 | Qty | Designator | Part | Value |
@@ -23,4 +32,3 @@ Full machine-readable BOM: [`bom.csv`](./bom.csv)
 ## What It Can Do
  
 Tap the card on a phone → the phone's NFC prompt pops up → it opens whatever was written to the chip, e.g. a link to your website or your WiFi credentials.
- 
